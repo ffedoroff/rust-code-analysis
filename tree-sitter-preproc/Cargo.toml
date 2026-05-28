@@ -1,13 +1,13 @@
 [package]
-name = "tree-sitter-preproc"
+name = "tree-sitter-preproc-code-split"
 description = "Preproc grammar for the tree-sitter parsing library"
 version = "0.20.3"
-authors = ["Calixte Denizet <cdenizet@mozilla.com>"]
+authors = ["Calixte Denizet <cdenizet@mozilla.com>", "Roman Fedorov <Roman.Fedorov@constructor.tech>"]
 license = "MIT"
 readme = "bindings/rust/README.md"
 keywords = ["incremental", "parsing", "preproc"]
 categories = ["parsing", "text-editors"]
-repository = "https://github.com/mozilla/rust-code-analysis"
+repository = "https://github.com/ffedoroff/rust-code-analysis-code-split"
 edition = "2021"
 
 build = "bindings/rust/build.rs"
